@@ -1,0 +1,3 @@
+# After Hours — object placement correction
+
+Requires Phases 1–3. Apply Phase 4 first if you intend to use it, so its new furniture is included in the correction. Open the AfterHours scene in edit mode, then choose After Hours > Fix Object Placement. Inspect before saving; the operation is grouped for Undo (Ctrl+Z). No existing runtime scripts, original scene or build settings are replaced. The patch uses existing object names and model renderer bounds, with optional Phase 4 props skipped if absent. Re-bake lighting after saving. Tested for ZIP integrity and reviewed against the previous source files; Unity compile and visual verification must happen locally.
